@@ -1,16 +1,27 @@
-# new_team_project
+# School Management
+A real estate investment platform developed as a graduation project. The system enables investors to browse investment opportunities, analyze property information, and manage their investment portfolios through a modern and user-friendly interface.
 
-A new Flutter project.
+## Features
 
-## Getting Started
+- Implemented user authentication and authorization system with role-based access control.
+- Developed a modern system for managing student exams, results, attendance, and announcements.
+- Integrated a teacher role with capabilities to manage courses, assessments, and student-related academic activities.
+- Built an administrative dashboard for centralized management of system data, users, and operational processes
 
-This project is a starting point for a Flutter application.
+## Technologies Used
 
-A few resources to get you started if this is your first Flutter project:
+### Frontend
+- Flutter
+- Dart
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+### Backend
+- Laravel
+- PHP
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+### Database
+- MySQl
+
+### Tools
+- Git & GitHub
+- Postman
+- VS Code
